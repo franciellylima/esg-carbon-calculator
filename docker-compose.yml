@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: esg-db-dev
+    environment:
+      POSTGRES_DB: esg_carbon_dev
+      POSTGRES_USER: esg_user
+      POSTGRES_PASSWORD: esg_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data_dev:/var/lib/postgresql/data
+
+  db-staging:
+    image: postgres:15-alpine
+    container_name: esg-db-staging
+    environment:
+      POSTGRES_DB: esg_carbon_staging
+      POSTGRES_USER: esg_user
+      POSTGRES_PASSWORD: esg_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data_staging:/var/lib/postgresql/data
+
+  db-prod:
+    image: postgres:15-alpine
+    container_name: esg-db-prod
+    environment:
+      POSTGRES_DB: esg_carbon_prod
+      POSTGRES_USER: esg_user
+      POSTGRES_PASSWORD: esg_password
+    ports:
+      - "5434:5432"
+    volumes:
+      - postgres_data_prod:/var/lib/postgresql/data
+
+volumes:
+  postgres_data_dev:
+  postgres_data_staging:
+  postgres_data_prod:

@@ -1,0 +1,10 @@
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\config\SwaggerConfig.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\repository\CarbonReportRepository.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\repository\CompanyRepository.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\dto\CarbonReportDTO.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\CarbonCalculatorApplication.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\controller\CalculatorController.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\model\Company.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\dto\CompanyDataDTO.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\model\CarbonReport.java
+C:\Users\Notebook\Desktop\esg-carbon-calculator\src\main\java\com\esg\carbon\service\CarbonCalculatorService.java

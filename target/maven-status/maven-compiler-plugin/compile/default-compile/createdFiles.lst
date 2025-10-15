@@ -1,0 +1,10 @@
+com\esg\carbon\controller\CalculatorController.class
+com\esg\carbon\config\SwaggerConfig.class
+com\esg\carbon\repository\CarbonReportRepository.class
+com\esg\carbon\model\CarbonReport.class
+com\esg\carbon\dto\CompanyDataDTO.class
+com\esg\carbon\dto\CarbonReportDTO.class
+com\esg\carbon\service\CarbonCalculatorService.class
+com\esg\carbon\CarbonCalculatorApplication.class
+com\esg\carbon\model\Company.class
+com\esg\carbon\repository\CompanyRepository.class
